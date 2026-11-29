@@ -97,3 +97,4 @@
 {"run": "20261128T035609Z", "at": "2026-11-28T04:00:07+00:00", "wall_s": 238.6, "sources": 497, "attempted": 496, "ok": 493, "schema_errors": 0, "jobs": 33620, "bytes": 283854717, "carried": 0, "not_modified": 382}
 {"run": "20261128T130458Z", "at": "2026-11-28T13:08:56+00:00", "wall_s": 238.5, "sources": 497, "attempted": 496, "ok": 493, "schema_errors": 0, "jobs": 33642, "bytes": 278823244, "carried": 0, "not_modified": 386}
 {"run": "20261128T205745Z", "at": "2026-11-28T21:01:43+00:00", "wall_s": 238.3, "sources": 497, "attempted": 496, "ok": 493, "schema_errors": 0, "jobs": 33630, "bytes": 281084332, "carried": 0, "not_modified": 383}
+{"run": "20261129T020819Z", "at": "2026-11-29T02:11:02+00:00", "wall_s": 162.6, "sources": 497, "attempted": 394, "ok": 391, "schema_errors": 0, "jobs": 17597, "bytes": 126692844, "carried": 102, "not_modified": 337}
