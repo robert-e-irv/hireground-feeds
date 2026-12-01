@@ -1,11 +1,11 @@
 {
- "verified_at": "2026-11-24T11:03:23+00:00",
+ "verified_at": "2026-12-01T19:38:54+00:00",
  "kept": [
   {
    "ats": "greenhouse",
    "slug": "oscar",
    "status": 200,
-   "jobs": 178,
+   "jobs": 185,
    "board_name": "Oscar Health",
    "name": "Oscar Health",
    "industry": "health"
@@ -14,7 +14,7 @@
    "ats": "greenhouse",
    "slug": "zocdoc",
    "status": 200,
-   "jobs": 64,
+   "jobs": 58,
    "board_name": "Zocdoc",
    "name": "Zocdoc",
    "industry": "health"
@@ -23,7 +23,7 @@
    "ats": "ashby",
    "slug": "hims-and-hers",
    "status": 200,
-   "jobs": 144,
+   "jobs": 140,
    "name": "Hims & Hers",
    "industry": "health"
   },
@@ -31,7 +31,7 @@
    "ats": "greenhouse",
    "slug": "flatironhealth",
    "status": 200,
-   "jobs": 24,
+   "jobs": 21,
    "board_name": "Flatiron Health",
    "name": "Flatiron Health",
    "industry": "health"
@@ -49,7 +49,7 @@
    "ats": "greenhouse",
    "slug": "komodohealth",
    "status": 200,
-   "jobs": 19,
+   "jobs": 20,
    "board_name": "Komodo Health",
    "name": "Komodo Health",
    "industry": "health"
@@ -66,7 +66,7 @@
    "ats": "greenhouse",
    "slug": "talkspace",
    "status": 200,
-   "jobs": 15,
+   "jobs": 14,
    "board_name": "Talkspace",
    "name": "Talkspace",
    "industry": "health"
@@ -75,7 +75,7 @@
    "ats": "greenhouse",
    "slug": "swordhealth",
    "status": 200,
-   "jobs": 19,
+   "jobs": 18,
    "board_name": "Sword",
    "name": "Sword Health",
    "industry": "health"
@@ -84,7 +84,7 @@
    "ats": "greenhouse",
    "slug": "garnerhealth",
    "status": 200,
-   "jobs": 58,
+   "jobs": 55,
    "board_name": "Garner Health",
    "name": "Garner Health",
    "industry": "health"
@@ -93,7 +93,7 @@
    "ats": "greenhouse",
    "slug": "honor",
    "status": 200,
-   "jobs": 16,
+   "jobs": 15,
    "board_name": "Honor",
    "name": "Honor",
    "industry": "health"
@@ -111,7 +111,7 @@
    "ats": "lever",
    "slug": "getmaple",
    "status": 200,
-   "jobs": 12,
+   "jobs": 11,
    "name": "Maple",
    "industry": "health"
   },
@@ -119,7 +119,7 @@
    "ats": "greenhouse",
    "slug": "affirm",
    "status": 200,
-   "jobs": 220,
+   "jobs": 214,
    "board_name": "Affirm",
    "name": "Affirm",
    "industry": "finance"
@@ -128,7 +128,7 @@
    "ats": "greenhouse",
    "slug": "chime",
    "status": 200,
-   "jobs": 80,
+   "jobs": 77,
    "board_name": "Chime Financial, Inc",
    "name": "Chime",
    "industry": "finance"
@@ -137,7 +137,7 @@
    "ats": "greenhouse",
    "slug": "brex",
    "status": 200,
-   "jobs": 263,
+   "jobs": 271,
    "board_name": "Brex",
    "name": "Brex",
    "industry": "finance"
@@ -146,7 +146,7 @@
    "ats": "ashby",
    "slug": "ramp",
    "status": 200,
-   "jobs": 180,
+   "jobs": 181,
    "name": "Ramp",
    "industry": "finance"
   },
@@ -154,7 +154,7 @@
    "ats": "greenhouse",
    "slug": "mercury",
    "status": 200,
-   "jobs": 68,
+   "jobs": 66,
    "board_name": "Mercury",
    "name": "Mercury",
    "industry": "finance"
@@ -163,7 +163,7 @@
    "ats": "greenhouse",
    "slug": "betterment",
    "status": 200,
-   "jobs": 25,
+   "jobs": 21,
    "board_name": "Betterment",
    "name": "Betterment",
    "industry": "finance"
@@ -172,7 +172,7 @@
    "ats": "greenhouse",
    "slug": "carta",
    "status": 200,
-   "jobs": 81,
+   "jobs": 80,
    "board_name": "Carta",
    "name": "Carta",
    "industry": "finance"
@@ -181,7 +181,7 @@
    "ats": "greenhouse",
    "slug": "robinhood",
    "status": 200,
-   "jobs": 159,
+   "jobs": 179,
    "board_name": "Robinhood",
    "name": "Robinhood",
    "industry": "finance"
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "coinbase",
    "status": 200,
-   "jobs": 249,
+   "jobs": 251,
    "board_name": "Coinbase",
    "name": "Coinbase",
    "industry": "finance"
@@ -199,7 +199,7 @@
    "ats": "ashby",
    "slug": "kraken.com",
    "status": 200,
-   "jobs": 94,
+   "jobs": 92,
    "name": "Kraken",
    "industry": "finance"
   },
@@ -207,7 +207,7 @@
    "ats": "ashby",
    "slug": "wealthsimple",
    "status": 200,
-   "jobs": 37,
+   "jobs": 33,
    "name": "Wealthsimple",
    "industry": "finance"
   },
@@ -215,7 +215,7 @@
    "ats": "greenhouse",
    "slug": "monzo",
    "status": 200,
-   "jobs": 53,
+   "jobs": 61,
    "board_name": "Monzo",
    "name": "Monzo",
    "industry": "finance"
@@ -224,7 +224,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "status": 200,
-   "jobs": 768,
+   "jobs": 766,
    "board_name": "Stripe",
    "name": "Stripe",
    "industry": "finance"
@@ -233,7 +233,7 @@
    "ats": "greenhouse",
    "slug": "gusto",
    "status": 200,
-   "jobs": 85,
+   "jobs": 82,
    "board_name": "Gusto, Inc.",
    "name": "Gusto",
    "industry": "finance"
@@ -242,7 +242,7 @@
    "ats": "greenhouse",
    "slug": "toast",
    "status": 200,
-   "jobs": 313,
+   "jobs": 284,
    "board_name": "Toast",
    "name": "Toast",
    "industry": "finance"
@@ -251,7 +251,7 @@
    "ats": "greenhouse",
    "slug": "sofi",
    "status": 200,
-   "jobs": 54,
+   "jobs": 59,
    "board_name": "SoFi",
    "name": "SoFi",
    "industry": "finance"
@@ -260,7 +260,7 @@
    "ats": "greenhouse",
    "slug": "tripactions",
    "status": 200,
-   "jobs": 239,
+   "jobs": 228,
    "board_name": "Navan",
    "name": "Navan",
    "industry": "finance"
@@ -269,7 +269,7 @@
    "ats": "greenhouse",
    "slug": "glossier",
    "status": 200,
-   "jobs": 18,
+   "jobs": 15,
    "board_name": "Glossier",
    "name": "Glossier",
    "industry": "retail"
@@ -287,7 +287,7 @@
    "ats": "greenhouse",
    "slug": "sweetgreen",
    "status": 200,
-   "jobs": 73,
+   "jobs": 69,
    "board_name": " sweetgreen",
    "name": "Sweetgreen",
    "industry": "retail"
@@ -305,7 +305,7 @@
    "ats": "greenhouse",
    "slug": "peloton",
    "status": 200,
-   "jobs": 44,
+   "jobs": 40,
    "board_name": "Peloton",
    "name": "Peloton",
    "industry": "retail"
@@ -314,7 +314,7 @@
    "ats": "greenhouse",
    "slug": "instacart",
    "status": 200,
-   "jobs": 96,
+   "jobs": 93,
    "board_name": "Instacart",
    "name": "Instacart",
    "industry": "retail"
@@ -323,7 +323,7 @@
    "ats": "greenhouse",
    "slug": "faire",
    "status": 200,
-   "jobs": 72,
+   "jobs": 74,
    "board_name": "Faire",
    "name": "Faire",
    "industry": "retail"
@@ -332,7 +332,7 @@
    "ats": "greenhouse",
    "slug": "parachutehome",
    "status": 200,
-   "jobs": 2,
+   "jobs": 4,
    "board_name": "Parachute Home",
    "name": "Parachute Home",
    "industry": "retail"
@@ -341,7 +341,7 @@
    "ats": "greenhouse",
    "slug": "mejuri",
    "status": 200,
-   "jobs": 177,
+   "jobs": 179,
    "board_name": "Mejuri",
    "name": "Mejuri",
    "industry": "retail"
@@ -350,7 +350,7 @@
    "ats": "greenhouse",
    "slug": "quince",
    "status": 200,
-   "jobs": 143,
+   "jobs": 147,
    "board_name": "Quince",
    "name": "Quince",
    "industry": "retail"
@@ -377,7 +377,7 @@
    "ats": "ashby",
    "slug": "hopper",
    "status": 200,
-   "jobs": 29,
+   "jobs": 33,
    "name": "Hopper",
    "industry": "retail"
   },
@@ -385,7 +385,7 @@
    "ats": "greenhouse",
    "slug": "airbnb",
    "status": 200,
-   "jobs": 199,
+   "jobs": 194,
    "board_name": "Airbnb",
    "name": "Airbnb",
    "industry": "retail"
@@ -394,7 +394,7 @@
    "ats": "greenhouse",
    "slug": "doordashusa",
    "status": 200,
-   "jobs": 407,
+   "jobs": 396,
    "board_name": "DoorDash USA",
    "name": "DoorDash",
    "industry": "retail"
@@ -403,7 +403,7 @@
    "ats": "greenhouse",
    "slug": "lyft",
    "status": 200,
-   "jobs": 144,
+   "jobs": 149,
    "board_name": "Lyft",
    "name": "Lyft",
    "industry": "retail"
@@ -421,7 +421,7 @@
    "ats": "greenhouse",
    "slug": "khanacademy",
    "status": 200,
-   "jobs": 4,
+   "jobs": 5,
    "board_name": "Khan Academy",
    "name": "Khan Academy",
    "industry": "education"
@@ -430,7 +430,7 @@
    "ats": "greenhouse",
    "slug": "duolingo",
    "status": 200,
-   "jobs": 53,
+   "jobs": 54,
    "board_name": "Duolingo",
    "name": "Duolingo",
    "industry": "education"
@@ -475,7 +475,7 @@
    "ats": "greenhouse",
    "slug": "wikimedia",
    "status": 200,
-   "jobs": 12,
+   "jobs": 13,
    "board_name": "Wikimedia Foundation",
    "name": "Wikimedia Foundation",
    "industry": "nonprofit"
@@ -484,7 +484,7 @@
    "ats": "greenhouse",
    "slug": "mozilla",
    "status": 200,
-   "jobs": 142,
+   "jobs": 146,
    "board_name": "Mozilla",
    "name": "Mozilla",
    "industry": "nonprofit"
@@ -502,7 +502,7 @@
    "ats": "greenhouse",
    "slug": "propublica",
    "status": 200,
-   "jobs": 4,
+   "jobs": 3,
    "board_name": "ProPublica",
    "name": "ProPublica",
    "industry": "nonprofit"
@@ -511,7 +511,7 @@
    "ats": "greenhouse",
    "slug": "givedirectly",
    "status": 200,
-   "jobs": 21,
+   "jobs": 20,
    "board_name": "GiveDirectly",
    "name": "GiveDirectly",
    "industry": "nonprofit"
@@ -520,7 +520,7 @@
    "ats": "greenhouse",
    "slug": "thenewyorktimes",
    "status": 200,
-   "jobs": 118,
+   "jobs": 120,
    "board_name": "The New York Times",
    "name": "The New York Times",
    "industry": "marketing"
@@ -529,7 +529,7 @@
    "ats": "greenhouse",
    "slug": "voxmedia",
    "status": 200,
-   "jobs": 21,
+   "jobs": 22,
    "board_name": "Vox Media Group",
    "name": "Vox Media",
    "industry": "marketing"
@@ -538,7 +538,7 @@
    "ats": "greenhouse",
    "slug": "buzzfeed",
    "status": 200,
-   "jobs": 4,
+   "jobs": 3,
    "board_name": "Employment Opportunities at BuzzFeed, Inc.",
    "name": "BuzzFeed",
    "industry": "marketing"
@@ -547,7 +547,7 @@
    "ats": "lever",
    "slug": "spotify",
    "status": 200,
-   "jobs": 88,
+   "jobs": 104,
    "name": "Spotify",
    "industry": "marketing"
   },
@@ -555,7 +555,7 @@
    "ats": "greenhouse",
    "slug": "figma",
    "status": 200,
-   "jobs": 148,
+   "jobs": 137,
    "board_name": "Figma",
    "name": "Figma",
    "industry": "design"
@@ -573,7 +573,7 @@
    "ats": "greenhouse",
    "slug": "gitlab",
    "status": 200,
-   "jobs": 251,
+   "jobs": 243,
    "board_name": "GitLab",
    "name": "GitLab",
    "industry": "software"
@@ -582,7 +582,7 @@
    "ats": "greenhouse",
    "slug": "databricks",
    "status": 200,
-   "jobs": 888,
+   "jobs": 886,
    "board_name": "Databricks",
    "name": "Databricks",
    "industry": "data"
@@ -591,7 +591,7 @@
    "ats": "greenhouse",
    "slug": "dropbox",
    "status": 200,
-   "jobs": 54,
+   "jobs": 53,
    "board_name": "Dropbox",
    "name": "Dropbox",
    "industry": "software"
@@ -600,7 +600,7 @@
    "ats": "greenhouse",
    "slug": "pinterest",
    "status": 200,
-   "jobs": 169,
+   "jobs": 157,
    "board_name": "Pinterest",
    "name": "Pinterest",
    "industry": "software"
@@ -609,7 +609,7 @@
    "ats": "greenhouse",
    "slug": "reddit",
    "status": 200,
-   "jobs": 147,
+   "jobs": 150,
    "board_name": "Reddit",
    "name": "Reddit",
    "industry": "software"
@@ -618,7 +618,7 @@
    "ats": "greenhouse",
    "slug": "cloudflare",
    "status": 200,
-   "jobs": 503,
+   "jobs": 534,
    "board_name": "Cloudflare",
    "name": "Cloudflare",
    "industry": "software"
@@ -627,7 +627,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "status": 200,
-   "jobs": 383,
+   "jobs": 387,
    "board_name": "Datadog",
    "name": "Datadog",
    "industry": "software"
@@ -636,7 +636,7 @@
    "ats": "greenhouse",
    "slug": "elastic",
    "status": 200,
-   "jobs": 384,
+   "jobs": 364,
    "board_name": "Elastic",
    "name": "Elastic",
    "industry": "software"
@@ -645,7 +645,7 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "status": 200,
-   "jobs": 420,
+   "jobs": 425,
    "board_name": "MongoDB",
    "name": "MongoDB",
    "industry": "software"
@@ -654,7 +654,7 @@
    "ats": "greenhouse",
    "slug": "okta",
    "status": 200,
-   "jobs": 372,
+   "jobs": 367,
    "board_name": "Okta",
    "name": "Okta",
    "industry": "software"
@@ -663,7 +663,7 @@
    "ats": "greenhouse",
    "slug": "asana",
    "status": 200,
-   "jobs": 109,
+   "jobs": 102,
    "board_name": "Asana",
    "name": "Asana",
    "industry": "software"
@@ -672,7 +672,7 @@
    "ats": "greenhouse",
    "slug": "twilio",
    "status": 200,
-   "jobs": 115,
+   "jobs": 110,
    "board_name": "Twilio",
    "name": "Twilio",
    "industry": "software"
@@ -681,7 +681,7 @@
    "ats": "greenhouse",
    "slug": "samsara",
    "status": 200,
-   "jobs": 292,
+   "jobs": 304,
    "board_name": "Samsara",
    "name": "Samsara",
    "industry": "software"
@@ -690,7 +690,7 @@
    "ats": "greenhouse",
    "slug": "airtable",
    "status": 200,
-   "jobs": 10,
+   "jobs": 8,
    "board_name": "Airtable",
    "name": "Airtable",
    "industry": "software"
@@ -708,7 +708,7 @@
    "ats": "greenhouse",
    "slug": "anthropic",
    "status": 200,
-   "jobs": 630,
+   "jobs": 638,
    "board_name": "Anthropic",
    "name": "Anthropic",
    "industry": "data"
@@ -726,7 +726,7 @@
    "ats": "ashby",
    "slug": "openai",
    "status": 200,
-   "jobs": 863,
+   "jobs": 865,
    "name": "OpenAI",
    "industry": "data"
   },
@@ -734,7 +734,7 @@
    "ats": "ashby",
    "slug": "notion",
    "status": 200,
-   "jobs": 172,
+   "jobs": 178,
    "name": "Notion",
    "industry": "software"
   },
@@ -750,7 +750,7 @@
    "ats": "ashby",
    "slug": "vanta",
    "status": 200,
-   "jobs": 67,
+   "jobs": 60,
    "name": "Vanta",
    "industry": "software"
   },
@@ -774,7 +774,7 @@
    "ats": "lever",
    "slug": "palantir",
    "status": 200,
-   "jobs": 306,
+   "jobs": 301,
    "name": "Palantir",
    "industry": "data"
   },
@@ -782,7 +782,7 @@
    "ats": "ashby",
    "slug": "1password",
    "status": 200,
-   "jobs": 80,
+   "jobs": 84,
    "name": "1Password",
    "industry": "software"
   },
@@ -790,7 +790,7 @@
    "ats": "greenhouse",
    "slug": "hootsuite",
    "status": 200,
-   "jobs": 18,
+   "jobs": 16,
    "board_name": "Hootsuite",
    "name": "Hootsuite",
    "industry": "marketing"
@@ -799,7 +799,7 @@
    "ats": "greenhouse",
    "slug": "hubspotjobs",
    "status": 200,
-   "jobs": 139,
+   "jobs": 88,
    "board_name": "HubSpot",
    "name": "HubSpot",
    "industry": "marketing"
@@ -817,7 +817,7 @@
    "ats": "lever",
    "slug": "outreach",
    "status": 200,
-   "jobs": 15,
+   "jobs": 12,
    "name": "Outreach",
    "industry": "sales"
   },
@@ -825,7 +825,7 @@
    "ats": "greenhouse",
    "slug": "attentive",
    "status": 200,
-   "jobs": 31,
+   "jobs": 27,
    "board_name": "Attentive",
    "name": "Attentive",
    "industry": "marketing"
@@ -834,7 +834,7 @@
    "ats": "greenhouse",
    "slug": "lattice",
    "status": 200,
-   "jobs": 4,
+   "jobs": 2,
    "board_name": "Lattice",
    "name": "Lattice",
    "industry": "people"
@@ -843,7 +843,7 @@
    "ats": "greenhouse",
    "slug": "flexport",
    "status": 200,
-   "jobs": 207,
+   "jobs": 211,
    "board_name": "Flexport",
    "name": "Flexport",
    "industry": "ops"
@@ -1508,7 +1508,7 @@
    "ats": "greenhouse",
    "slug": "intercom",
    "status": 200,
-   "jobs": 122,
+   "jobs": 132,
    "board_name": "Fin",
    "reason": "board name 'Fin' doesn't match 'Intercom'",
    "name": "Intercom",
