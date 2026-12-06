@@ -111,3 +111,4 @@
 {"run": "20261205T015114Z", "at": "2026-12-05T01:55:11+00:00", "wall_s": 236.8, "sources": 493, "attempted": 492, "ok": 489, "schema_errors": 0, "jobs": 32754, "bytes": 334073429, "carried": 0, "not_modified": 323}
 {"run": "20261205T104744Z", "at": "2026-12-05T10:51:40+00:00", "wall_s": 235.9, "sources": 493, "attempted": 492, "ok": 489, "schema_errors": 0, "jobs": 32769, "bytes": 299256744, "carried": 0, "not_modified": 378}
 {"run": "20261205T191854Z", "at": "2026-12-05T19:22:51+00:00", "wall_s": 236.7, "sources": 493, "attempted": 492, "ok": 489, "schema_errors": 0, "jobs": 32742, "bytes": 283960691, "carried": 0, "not_modified": 380}
+{"run": "20261206T014343Z", "at": "2026-12-06T01:47:38+00:00", "wall_s": 234.5, "sources": 493, "attempted": 492, "ok": 489, "schema_errors": 0, "jobs": 32734, "bytes": 60852590, "carried": 0, "not_modified": 469}
