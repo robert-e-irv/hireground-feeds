@@ -149,3 +149,4 @@
 {"run": "20261220T062628Z", "at": "2026-12-20T06:30:18+00:00", "wall_s": 230.1, "sources": 484, "attempted": 483, "ok": 480, "schema_errors": 0, "jobs": 31738, "bytes": 196207042, "carried": 0, "not_modified": 413}
 {"run": "20261220T132454Z", "at": "2026-12-20T13:28:45+00:00", "wall_s": 231.1, "sources": 484, "attempted": 483, "ok": 480, "schema_errors": 0, "jobs": 31725, "bytes": 286066879, "carried": 0, "not_modified": 377}
 {"run": "20261220T182815Z", "at": "2026-12-20T18:30:44+00:00", "wall_s": 149.3, "sources": 484, "attempted": 382, "ok": 379, "schema_errors": 0, "jobs": 15922, "bytes": 5218293, "carried": 101, "not_modified": 376}
+{"run": "20261220T222749Z", "at": "2026-12-20T22:31:40+00:00", "wall_s": 230.7, "sources": 484, "attempted": 483, "ok": 480, "schema_errors": 0, "jobs": 31697, "bytes": 271859110, "carried": 0, "not_modified": 378}
