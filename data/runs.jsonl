@@ -155,3 +155,4 @@
 {"run": "20261221T190302Z", "at": "2026-12-21T19:06:52+00:00", "wall_s": 229.7, "sources": 484, "attempted": 483, "ok": 480, "schema_errors": 0, "jobs": 31660, "bytes": 341540104, "carried": 0, "not_modified": 301}
 {"run": "20261222T012927Z", "at": "2026-12-22T01:33:17+00:00", "wall_s": 230.7, "sources": 484, "attempted": 483, "ok": 480, "schema_errors": 0, "jobs": 31723, "bytes": 297703183, "carried": 0, "not_modified": 359}
 {"run": "20261222T085903Z", "at": "2026-12-22T09:02:53+00:00", "wall_s": 230.0, "sources": 484, "attempted": 483, "ok": 480, "schema_errors": 0, "jobs": 31714, "bytes": 226242677, "carried": 0, "not_modified": 409}
+{"run": "20261222T165121Z", "at": "2026-12-22T16:55:12+00:00", "wall_s": 230.3, "sources": 484, "attempted": 483, "ok": 480, "schema_errors": 0, "jobs": 31662, "bytes": 291870749, "carried": 0, "not_modified": 356}
